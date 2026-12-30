@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars, which git ignores.
+target_id = "123456789012"
+
+# Leave empty to report only. See "Turning on enforcement" in the README.
+enforced_for = []

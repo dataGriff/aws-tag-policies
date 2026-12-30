@@ -1,0 +1,19 @@
+# The allowed tag values. The tag policy and modules/tags both read this file.
+# Everything here must be lowercase.
+
+organisation:
+  - hungovercoders
+
+# TODO: replace the placeholders.
+domain:
+  - placeholder-domain-1
+  - placeholder-domain-2
+
+# TODO: replace the placeholders.
+team:
+  - placeholder-team-1
+  - placeholder-team-2
+
+# A repo tag must start with one of these. End each with a slash.
+repo_prefixes:
+  - https://github.com/hungovercoders/
